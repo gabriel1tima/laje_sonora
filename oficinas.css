@@ -98,6 +98,10 @@ h3 {
     color: var(--fita);
 }
 
+.foto{
+    background-color: var(--concreto-escuro);
+}
+
 .foto-azul {
     background-color: var(--caixa-dagua);
 }
